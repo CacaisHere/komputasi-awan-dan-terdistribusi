@@ -4,7 +4,8 @@
 - Opsi yang dipertimbangkan dan kenapa akhirnya memilih salah satu: Opsi yang kami pertimbangkan yaitu Private Cloud. karena Sistem Data Kependudukan mengelola data pribadi yang sangat sensitif sehingga butuh kendali penuh pemerintah terhadap infrastruktur dan penyimpanan data. Lalu, untuk karakteristik NIST, private cloud tetap dapat menyediakan on-demand-self-service, broad network access, resource pooling, rapid elasticity, dan measured service. sehingga pemerintah dapat memberikan akses kepada ribuan instansi sekaligus menjaga kerahasiaan data dan meningkatkan kapasitas sistem jika terjadi lonjakan request.
 
 ## Diskusi service model per komponen
-- ...
+- IaaS untuk database utama yang menyimpan data penduduk (nama, NIK, alamat, data biometrik) karena membutuhkan kontrol penuh untuk urusan server dan keamanan.
+- PaaS untuk melakukan verifikasi KYC yang dibutuhkan instansi. Jadi, lebih mudah dikembangkan lalu apabila ada lonjakan akses kapasitasnya bisa disesuaikan tanpa harus mengelola servernya sendiri. Data tetap di infrastruktur yang dikendalikan negara, sementara layanannya bisa menyesuaikan jumlah pengguna agar tetap lancar dan tidak mudah downtime saat lonjakan akses terjadi.
 
 ## Log Penggunaan AI (Level 2)
 
