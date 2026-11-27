@@ -19,6 +19,12 @@
     - Mitigasi : dengan menerapkan enkripsi, MFA, RBAC dan pengecekan secara berkala
 
 
+## Diskusi bandingkan singkat dengan satu alternatif yang kalian tolak
+Public cloud memiliki keunggulan di skalabilitas karena kapasistas layanannya bisa ditingkatkan dengan lebih cepat dan fleksibel sesuai kebutuhan.Namun, dari segi infrastruktur public cloud dikelola oleh penyedia layanan, sehingga pemerintah tidak memiliki kendali langsung. Untuk segi biaya, public cloud cenderung melakukan pembayaran berdasarkan penggunaan layanan, sedangkan Private cloud membutuhkan investasi awal untuk membangun server dan pusat data sendiri.
+
+Private cloud memberikan kontrol keamanan dnan pengelolaan data yang lebih besar kepada oemerintah karna data yang disimpan ppada pusat data yang di kendalikan sendiri. Oleh karena itu, public cloud tidak kami gunakan karna kurang sesuai dengan keinginan pemerintah yang mengharuskan kendali penuh terhadap infrastruktur dan pengelolaan data sensitif. 
+
+
 ## Log Penggunaan AI (Level 2)
 
 > Wajib diisi sesuai kebijakan Level 2 di [`../RUBRIK-UMUM.md`](../RUBRIK-UMUM.md). Tulis "Tidak memakai AI" pada baris pertama jika memang tidak dipakai. Hanya untuk brainstorming ide/outline — bukan untuk kode/analisis/teks akhir.
