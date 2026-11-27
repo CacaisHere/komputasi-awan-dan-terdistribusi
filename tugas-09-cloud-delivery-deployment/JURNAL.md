@@ -7,6 +7,18 @@
 - IaaS untuk database utama yang menyimpan data penduduk (nama, NIK, alamat, data biometrik) karena membutuhkan kontrol penuh untuk urusan server dan keamanan.
 - PaaS untuk melakukan verifikasi KYC yang dibutuhkan instansi. Jadi, lebih mudah dikembangkan lalu apabila ada lonjakan akses kapasitasnya bisa disesuaikan tanpa harus mengelola servernya sendiri. Data tetap di infrastruktur yang dikendalikan negara, sementara layanannya bisa menyesuaikan jumlah pengguna agar tetap lancar dan tidak mudah downtime saat lonjakan akses terjadi.
 
+## Diskusi Resiko dan Mitigasi
+1. Kegagalan infrastruktur
+    - seperti terjadinya gangguan server atau jaringan dapat menyebkan sistem tidak bisa diakses karna infrastruktornya di kelola sendiri oleh pemerintah
+    - Mitigasi : Menyediakan server cadangan dan backup secara rutin
+2. Lonjakan akses
+    - Banyak instansi yang mengakses sistem secara bersamaan sehingga kapasitras server overload
+    - Mitigasi : Menggunakan load balancing, auto scaling, caching dan menyediakan server tambahan
+3. Kebocoran data
+    - Data-data penting seperti NIK,alamat , dan biometrik dapat berisiko dicuri atau disalahgunakan
+    - Mitigasi : dengan menerapkan enkripsi, MFA, RBAC dan pengecekan secara berkala
+
+
 ## Log Penggunaan AI (Level 2)
 
 > Wajib diisi sesuai kebijakan Level 2 di [`../RUBRIK-UMUM.md`](../RUBRIK-UMUM.md). Tulis "Tidak memakai AI" pada baris pertama jika memang tidak dipakai. Hanya untuk brainstorming ide/outline — bukan untuk kode/analisis/teks akhir.
