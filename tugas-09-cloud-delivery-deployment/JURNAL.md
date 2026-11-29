@@ -32,4 +32,4 @@ Private cloud memberikan kontrol keamanan dnan pengelolaan data yang lebih besar
 | Tanggal | Tool AI | Prompt yang diberikan | Ringkasan saran/ide AI | Bagaimana diolah jadi tulisan/kode sendiri |
 |27/11/2026|GPT|jelaskan dan sebutkan secara singkat untuk recall apa saja dalam deployement model dan karakteristik NIST|Public = umum, private = satu organisasi, community = beberapa organisasi dengan kepentingan sama, hybrid = gabungan,  karakteristik NIST => on-demand self-service = mandiri, Broad Network Access = akses jaringan, Resource Pooling = Berbagi sumber daya, Rapid Elasticity = fleksibel, Measured Service = Terukur / Pay as you go |dipahami lalu analisis opsi mana yang cocok dengan soal|
 
-| ... | ... | ... | ... | ... |
+| 27/11/2026 | GPT | Apa kemungkinan masalah yang akan muncul jika Pemerintah menggunakan sistem cloud sendiri | Ai memberikan beberapa kemungkinan masalah yang akan terjadi seperti gangguan server | kami memilih beberapa resiko yang relevan lalu menambahkan mitigasinya |
