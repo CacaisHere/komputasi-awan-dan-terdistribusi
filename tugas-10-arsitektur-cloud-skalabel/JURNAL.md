@@ -1,7 +1,7 @@
 # Jurnal Proses — Tugas 10
 
 ## Setup Nginx & multi-instance
-- Kendala saat konfigurasi upstream: ...
+- Kendala saat konfigurasi upstream: -
 
 ## Hasil Load Test Horizontal (3 instance)
 - Distribusi request per instance: ...
