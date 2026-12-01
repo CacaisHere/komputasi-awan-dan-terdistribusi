@@ -4,8 +4,8 @@
 - Kendala saat konfigurasi upstream: -
 
 ## Hasil Load Test Horizontal (3 instance)
-- Distribusi request per instance: ...
-
+- Distribusi request per instance: beban dibagi secara merata ke 3 distance(app1:100, app2:100, app3:100) dengan waktu 1,39 detik yang mengindikasikan load balancing berjalan dengan baik 
+![hasil](bukti/load_test.png)
 ## Hasil Setelah Scale-up (4 instance)
 - Distribusi request per instance: beban dibagi secara merata ke empat instance dengan waktu 1,75 detik (app1:75 request, app2:75 request, app3:75 request, app4:75 request)
 
