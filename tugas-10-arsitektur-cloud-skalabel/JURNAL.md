@@ -34,4 +34,5 @@
 
 | Tanggal | Tool AI | Prompt yang diberikan | Ringkasan saran/ide AI | Bagaimana diolah jadi tulisan/kode sendiri |
 |---|---|---|---|---|
-| ... | ... | ... | ... | ... |
+| 30-11-2026 | ChatGPT | Apa saja yang perlu diperhatikan saat membandingkan hasil horizontal scaling dan vertical | Memberikan ide mengenai perbandingan jumlah instance, distribusi request, penggunaan resource, dan waktu pengujian | Kami menggunakan jawaban tersebut untuk acuan melakukan pengamatan dan menyusun perbandingan berdasarkan hasil pengujian yang sudah dilakukan |
+| -2026 | ChatGPT | .... | ... | ..|
