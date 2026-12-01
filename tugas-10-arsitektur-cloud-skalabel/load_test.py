@@ -29,7 +29,9 @@ def kirim_request():
             # TODO 2: ekstrak instance_id dari `body` sesuai format response
             # yang kalian buat di app.py, lalu:
             # with lock:
-            #     hasil[instance_id] += 1
+            instance_id = body.strip().replace("Ditangani oleh instance: ", "")
+            with lock:
+                hasil[instance_id] += 1
             pass
     except Exception as e:
         with lock:
@@ -47,7 +49,10 @@ def main():
         t.start()
         # TODO 3: batasi jumlah thread aktif bersamaan sesuai CONCURRENCY
         # (mis. dengan semaphore, atau proses batch per CONCURRENCY thread).
-
+        if len(threads) % CONCURRENCY == 0:
+            for t in threads:
+                t.join()
+            threads = []
     for t in threads:
         t.join()
 
