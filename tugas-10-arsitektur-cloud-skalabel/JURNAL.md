@@ -7,10 +7,14 @@
 - Distribusi request per instance: ...
 
 ## Hasil Setelah Scale-up (4 instance)
-- Distribusi request per instance: ...
+- Distribusi request per instance: beban dibagi secara merata ke empat instance dengan waktu 1,75 detik (app1:75 request, app2:75 request, app3:75 request, app4:75 request)
+
+![hasil](bukti/Hasil%20Setelah%20Scale-up%20(4%20instance).png)
 
 ## Hasil Vertical Scaling (1 instance besar)
-- Latensi/kegagalan dibanding horizontal: ...
+- Latensi/kegagalan dibanding horizontal: waktu pengujian 1,48 detik (lebih cepat 0,27 detik dibandingkan horizontal scalling 4 instance)
+
+![hasil](bukti/Hasil%20Vertical%20Scaling%20(1%20instance%20besar).png)
 
 ## Log Penggunaan AI (Level 2)
 
