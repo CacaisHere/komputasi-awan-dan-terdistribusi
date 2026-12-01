@@ -33,13 +33,9 @@
 > Wajib diisi sesuai kebijakan Level 2 di [`../RUBRIK-UMUM.md`](../RUBRIK-UMUM.md). Tulis "Tidak memakai AI" pada baris pertama jika memang tidak dipakai. Hanya untuk brainstorming ide/outline — bukan untuk kode/analisis/teks akhir.
 
 | Tanggal | Tool AI | Prompt yang diberikan | Ringkasan saran/ide AI | Bagaimana diolah jadi tulisan/kode sendiri |
-
+|---|---|---|---|---|
 | 30-11-2026 | ChatGPT | Apa saja yang perlu diperhatikan saat membandingkan hasil horizontal scaling dan vertical | Memberikan ide mengenai perbandingan jumlah instance, distribusi request, penggunaan resource, dan waktu pengujian | Kami menggunakan jawaban tersebut untuk acuan melakukan pengamatan dan menyusun perbandingan berdasarkan hasil pengujian yang sudah dilakukan |
-
 | 30-11-2026 | ChatGPT | load balancing itu apa? | Load balancing adalah proses membagi beban kerja (traffic atau request) ke beberapa server agar tidak hanya satu server yang bekerja terlalu berat. | dipahami |
-
 | 30-11-2026 | ChatGPT | apakah load balancing ini kaya otomatisasi scaling gitu? seperti pada cloud? | Mirip, tetapi Load Balancing dan Auto Scaling itu dua konsep yang berbeda. Load Balancing: Membagi beban request ke server-server yang tersedia. Auto Scaling: Menambah atau mengurangi jumlah server secara otomatis berdasarkan kebutuhan beban sistem. | dipahami |
-
 | 30-11-2026 | ChatGPT | apakah setiap sistem punya load balancing? | Tidak. Tidak semua sistem membutuhkan load balancing. Penggunaannya bergantung pada skala sistem, jumlah pengguna, traffic, dan kebutuhan availability. | dipahami |
-
 | 30-11-2026 | ChatGPT | brrti load balancing ini dibuat sama programmer? | Bisa dibuat dan dikonfigurasi oleh programmer, tetapi load balancing tidak selalu dibuat dari nol oleh programmer. Ada beberapa cara: Menggunakan layanan cloud, Menggunakan software load balancer salah satunya nginx. | dipahami |
