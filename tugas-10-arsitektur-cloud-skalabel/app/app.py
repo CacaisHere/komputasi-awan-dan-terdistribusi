@@ -3,7 +3,7 @@ Tugas 10 - Aplikasi sederhana untuk simulasi Load Balancing.
 Mengembalikan ID instance-nya sendiri supaya distribusi beban bisa diamati.
 """
 
-import os
+import os 
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
