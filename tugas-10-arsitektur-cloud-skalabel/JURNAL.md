@@ -16,6 +16,12 @@
 
 ![hasil](bukti/Hasil%20Vertical%20Scaling%20(1%20instance%20besar).png)
 
+
+## Menjawab soal readme.md
+2. Perbandingan hasil **Horizontal Scaling (3-4 instance kecil)** vs **Vertical Scaling (1 instance besar)** — mana yang lebih tangguh untuk skenario *thundering herd* seperti TicketGo, dan kenapa.
+- Jawab : Menurut kami, yang paling tangguh adalah Horizontal scalling dibandingkan dengan dengan vertical scalling, meskipun waktu eksekusi pada Horizontal scalling sedikit lebih lambat 0.27 detik dibanding dengan vertical, hal ini terjadi karena overhead pembagian trafik oleh nginx antar container. namun, selisih tersebut sepadan karena kapasitaa pemrosesan pararelnya jauh lebih besar dan tidak mudah crash saat trafik meledak hingga jutaan pengguna. selain itu, saat simulasi, 4 instance berhasil membagi beban secara rata(masing-masing 75 req.) sehingga mencegah single point of failure seperti pada 1 instance saja.
+
+3. Jelaskan **keterbatasan simulasi ini** dibanding *auto-scaling* cloud sungguhan (mis. AWS Auto Scaling Group): di sini kalian menambah instance **manual**, sedangkan cloud asli menambah/mengurangi instance **otomatis berdasarkan metrik** (CPU, jumlah request) tanpa campur tangan manusia. Jelaskan komponen apa yang dibutuhkan agar proses manual kalian bisa jadi otomatis (mis. metric collector + auto-scaler + health check)
 ## Log Penggunaan AI (Level 2)
 
 > Wajib diisi sesuai kebijakan Level 2 di [`../RUBRIK-UMUM.md`](../RUBRIK-UMUM.md). Tulis "Tidak memakai AI" pada baris pertama jika memang tidak dipakai. Hanya untuk brainstorming ide/outline — bukan untuk kode/analisis/teks akhir.
