@@ -44,6 +44,8 @@ Jawab : docker container berbagi 1 kernel dengan host jadi overheadnya sangat ke
 
 3. Estimasi kasar: jika ini benar-benar di-deploy ke VM cloud (mis. AWS EC2 t2.micro Free Tier), instance seperti apa yang dibutuhkan dan berapa biayanya jika keluar dari batas free tier?
 
+Jawab : 
+
 ## Struktur Submission
 
 ```

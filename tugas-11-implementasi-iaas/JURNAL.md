@@ -7,7 +7,11 @@
 - error /opt/provision/provision.sh: no such file or directory saat menjalankan perintah docker run --rm -it foodgo-custom-vm
 
 ## Bukti otomasi berjalan
-- Ringkasan hasil (detail lengkap di folder bukti/): ...
+- Ringkasan hasil (detail lengkap di folder bukti/): Saat dinyalakan, container berhasil menjalankan proses provisioning secara otomatis lalu script kemudian menyiapkan folder untuk menyimpan data dan juga hasil backup. Cron akan menjalankan backup setiap satu menit, terlihat dari beberapa folder backup yang muncul dengan waktu berbeda dan catatan proses backup di provision.log
+
+![hasil](bukti/berhasilBackup.png)
+
+![hasil](bukti/buktiBackupAktif.png)
 
 ## Log Penggunaan AI (Level 2)
 
