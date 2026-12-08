@@ -41,7 +41,36 @@ log "Provisioning dimulai - simulasi VM baru menyala"
 #     sleep 30
 #   done
 
-log "TODO: implementasikan skenario otomasi yang dipilih kelompok"
+SOURCE_DIR="/data/penting"
+BACKUP_DIR="/data/backup"
+BACKUP_SCRIPT="/usr/local/bin/run-backup.sh"
+
+mkdir -p "$SOURCE_DIR" "$BACKUP_DIR"
+echo "Contoh data awal" > "$SOURCE_DIR/sample.txt"
+
+cat <<EOF > "$BACKUP_SCRIPT"
+#!/bin/bash
+set -euo pipefail
+SOURCE_DIR="$SOURCE_DIR"
+BACKUP_DIR="$BACKUP_DIR"
+TIMESTAMP=\$(date '+%Y%m%d-%H%M%S')
+DEST="\$BACKUP_DIR/backup-\$TIMESTAMP"
+mkdir -p "\$DEST"
+rsync -a "\$SOURCE_DIR/" "\$DEST/"
+echo "\$(date '+%Y-%m-%d %H:%M:%S') - Backup otomatis selesai ke \$DEST" >> "$LOG_FILE"
+EOF
+
+chmod +x "$BACKUP_SCRIPT"
+
+echo "* * * * * root $BACKUP_SCRIPT" > /etc/cron.d/backup-job
+chmod 0644 /etc/cron.d/backup-job
+crontab /etc/cron.d/backup-job
+service cron start >/dev/null 2>&1 || cron
+
+"$BACKUP_SCRIPT"
+log "Backup otomatis terjadwal aktif (sumber: $SOURCE_DIR -> tujuan: $BACKUP_DIR)"
+
+# log "TODO: implementasikan skenario otomasi yang dipilih kelompok"
 
 log "Provisioning selesai"
 
