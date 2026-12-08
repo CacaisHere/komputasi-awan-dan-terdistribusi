@@ -1,10 +1,10 @@
 # Jurnal Proses — Tugas 11
 
 ## Pemilihan skenario otomasi
-- Skenario dipilih & alasan: ...
+- Skenario dipilih & alasan: Backup otomatis terjadwal, alasannya karena itu kebutuhan operasional yang paling krusial bagi perusahaan supaya data penting tetap aman kalau terhapus, kegagalan sistem, atau rusak yanpa harus backup manual, dan hasilnya juga mudah dibuktikan lewat folder backup baru yang muncul berkala
 
 ## Kendala saat build/run
-- ...
+- -
 
 ## Bukti otomasi berjalan
 - Ringkasan hasil (detail lengkap di folder bukti/): ...
