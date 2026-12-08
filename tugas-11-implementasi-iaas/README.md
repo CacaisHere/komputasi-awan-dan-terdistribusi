@@ -35,8 +35,13 @@ docker run --rm -it foodgo-custom-vm
 ## Analisis yang Wajib Ditulis di `README.md`
 
 1. Jelaskan mengapa skenario ini termasuk **IaaS** (bukan PaaS/SaaS) — kaitkan dengan siapa yang bertanggung jawab mengelola apa (OS, runtime, aplikasi) di model IaaS.
+
 jawab: karena penyedia infrastruktur hanya bertanggung jawab menyediakan sumber daya komputasi dasar, jaringan, dan lapisan virtualisasi/host, sementara pengguna sendiri yang memegang kendali penuh mulai dari lapisan sistem operasi ke atas. pada tugas ini, tim kami juga memilih citra OS (ubuntu:22.04), memasang dan mengelola runtime maupun tools pendukung (cron, rsync, curl), hingga mengerjakann aplikasi otomasi (provision.sh) beserta pengelolaan data backup-nya.
+
 2. Jelaskan **perbedaan Docker container vs VM sungguhan** (isolasi kernel, overhead, use case mana yang lebih cocok untuk container vs VM) — dan kapan simulasi Docker ini **tidak cukup** merepresentasikan IaaS asli (mis. jika perusahaan butuh kernel Linux custom atau OS berbeda dari host).
+
+Jawab : docker container berbagi 1 kernel dengan host jadi overheadnya sangat kecil dan hemat sumber daya, sedangkan VM punya sistem operasi dan kernel sendiri diatas hypervisor sehingga isolasinya lebih kuat meski overhead dan ukurannya lebih besar. Simulasi docker tidak cukup mewakili IaaS asli jika skenarionya butuh kernel linux yang dicustom, harus load modul kernel tertentu dulu atau jalanin OS yang kernelnya beda dari host. Karena  semua container tetap bergantung ke kernel yang sama. 
+
 3. Estimasi kasar: jika ini benar-benar di-deploy ke VM cloud (mis. AWS EC2 t2.micro Free Tier), instance seperti apa yang dibutuhkan dan berapa biayanya jika keluar dari batas free tier?
 
 ## Struktur Submission
