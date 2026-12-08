@@ -44,7 +44,7 @@ Jawab : docker container berbagi 1 kernel dengan host jadi overheadnya sangat ke
 
 3. Estimasi kasar: jika ini benar-benar di-deploy ke VM cloud (mis. AWS EC2 t2.micro Free Tier), instance seperti apa yang dibutuhkan dan berapa biayanya jika keluar dari batas free tier?
 
-Jawab : 
+Jawab : Menggunakan instance t2.micro dengan penyimpanan standar karena script backup otomatis tidak membutuhkan spesifikasi server yang begitu besar dan apabila masa free tiernya sudah berakhir mungkin biaya operasionalnya masih tergolong agak terjangkau mungkin sekitar US$10 - US$15 (kalau server menyala 24 jam) per bulannya untuk biaya server dan juga penyimpanannya dari tarif yang ada di hasil pencarian.
 
 ## Struktur Submission
 
