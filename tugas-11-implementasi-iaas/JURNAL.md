@@ -4,7 +4,7 @@
 - Skenario dipilih & alasan: Backup otomatis terjadwal, alasannya karena itu kebutuhan operasional yang paling krusial bagi perusahaan supaya data penting tetap aman kalau terhapus, kegagalan sistem, atau rusak yanpa harus backup manual, dan hasilnya juga mudah dibuktikan lewat folder backup baru yang muncul berkala
 
 ## Kendala saat build/run
-- -
+- error /opt/provision/provision.sh: no such file or directory saat menjalankan perintah docker run --rm -it foodgo-custom-vm
 
 ## Bukti otomasi berjalan
 - Ringkasan hasil (detail lengkap di folder bukti/): ...
