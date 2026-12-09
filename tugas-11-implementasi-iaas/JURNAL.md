@@ -19,4 +19,4 @@
 
 | Tanggal | Tool AI | Prompt yang diberikan | Ringkasan saran/ide AI | Bagaimana diolah jadi tulisan/kode sendiri |
 |---|---|---|---|---|
-| ... | ... | ... | ... | ... |
+| 8-12-2026 | ... | Apa saja poin konsep utama yang perlu dibandingkan kalau menggunakan Docker container dan VM? | Memberikan kerangka poin perbandingan antara konsep shared kernel di container dan hypervisor di VM | menganalisis dan dikembangkan untuk jawabannya |
