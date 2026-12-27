@@ -8,14 +8,15 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-NAMA_KELOMPOK = "TODO: isi nama kelompok kalian"
+NAMA_KELOMPOK = "Kelompok `8"
 
 
 @app.route("/")
 def index():
     # TODO 1: kembalikan response yang menampilkan NAMA_KELOMPOK dan
     # waktu server saat ini (datetime.datetime.now()).
-    return f"TODO: tampilkan info kelompok - {NAMA_KELOMPOK}"
+    waktu = datetime.datetime.now()
+    return f"Nama Kelompok : {NAMA_KELOMPOK}\nWaktu Server : {waktu}"
 
 
 @app.route("/health")
