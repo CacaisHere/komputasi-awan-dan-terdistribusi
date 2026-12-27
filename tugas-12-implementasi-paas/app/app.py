@@ -25,7 +25,7 @@ def health():
     waktu_server = datetime.datetime.now()
     return jsonify({
         "status": "ok",
-        "timestamp" : waktu_server.isoformat()
+        "timestamp" : waktu_server.isoformat(   )
     })
 
 
