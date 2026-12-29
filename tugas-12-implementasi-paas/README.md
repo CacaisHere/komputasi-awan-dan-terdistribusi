@@ -36,8 +36,8 @@ Jika kelompok kalian ingin coba platform lain (Railway, Fly.io, dll.) yang mungk
 Jawab : 
 - URL utama: https://martinymimi.pythonanywhere.com/
 - Health check: https://martinymimi.pythonanywhere.com/health
-- screenshot aplikasi dari browser [!pengujian](../tugas-12-implementasi-paas/bukti/Pengujian%20Platform.png)
-- screenshot health check dari browser [!health-check](../tugas-12-implementasi-paas/bukti/Pengujian%20Health%20Platform.png) 
+- screenshot aplikasi dari browser ![pengujian](../tugas-12-implementasi-paas/bukti/Pengujian%20Platform.png)
+- screenshot health check dari browser ![health-check](../tugas-12-implementasi-paas/bukti/Pengujian%20Health%20Platform.png) 
 
 2. Tabel perbandingan **tanggung jawab kalian vs tanggung jawab platform** (kaitkan ke *Shared Responsibility* yang akan dibahas lebih dalam di Tugas 14).
 
