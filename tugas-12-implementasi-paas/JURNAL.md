@@ -27,7 +27,8 @@
 10. Menjalankan https://martinymimi.pythonanywhere.com/ dan https://martinymimi.pythonanywhere.com/health di browser. ![pengujian](../tugas-12-implementasi-paas/bukti/Pengujian%20Platform.png) ![pengujian-health](../tugas-12-implementasi-paas/bukti/Pengujian%20Health%20Platform.png)
 
 ## Link aplikasi aktif
-- ...
+- URL utama: https://martinymimi.pythonanywhere.com/
+- Health check: https://martinymimi.pythonanywhere.com/health
 
 ## Log Penggunaan AI (Level 2)
 

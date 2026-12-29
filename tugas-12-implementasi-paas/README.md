@@ -40,8 +40,20 @@ Jawab :
 - screenshot health check dari browser [!health-check](../tugas-12-implementasi-paas/bukti/Pengujian%20Health%20Platform.png) 
 
 2. Tabel perbandingan **tanggung jawab kalian vs tanggung jawab platform** (kaitkan ke *Shared Responsibility* yang akan dibahas lebih dalam di Tugas 14).
-3. Apa yang terjadi jika aplikasi kalian butuh **library sistem operasi khusus** yang tidak didukung platform PaaS (mis. driver khusus) — jelaskan kapan justru IaaS/kontainer custom (Tugas 11) lebih tepat dibanding PaaS.
 
+| Komponen | tanggung jawab kami | tanggung jawab platform |
+|---|---|---|
+| Aplikasi | Membuat dan memperbaiki kode aplikasi flask | Menyediakan layanan |
+| Data | Mengatur data yang digunakan dan disimpan | Menyediakan penyimpanan yang digunakan platform|
+| Runtime | Memilih versi phyton yang tersedia dan memastikan aplikasi bisa berjalan | Menyediakan dan mengelola phyton |
+| Middleware | Menentukan library yang dibutuhkan aplikasi | Mengelola komponen pendukung yang dibutuhkan |
+| Operating System | Tidak perlu memasang atau mengatur sistem operasi pada server | Menyediakan, mengelola, dan memperbarui sistem operasi pada server |
+| Virtualization | Tidak perlu mengatur pembagian sumber daya server | Mengatur pembagian sumber daya server agar bisa digunakan untuk menjalankan layanan |
+| Infrastruktur (server, storage, networking) | Mengatur file dan data aplikasi serta pengaturan yang diperlukan | Menyediakan dan mengelola server, tempat penyimpanan, dan jaringan |
+
+Kami lebih ke pembuatan aplikasi, pengaturan library, dan pengelolaan datanya. Sedangkan PythonAnywhere menangani lingkungan server dan infrastruktur pendukungnya.
+
+3. Apa yang terjadi jika aplikasi kalian butuh **library sistem operasi khusus** yang tidak didukung platform PaaS (mis. driver khusus) — jelaskan kapan justru IaaS/kontainer custom (Tugas 11) lebih tepat dibanding PaaS.
 ## Struktur Submission
 
 ```
