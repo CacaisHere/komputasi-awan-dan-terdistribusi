@@ -54,6 +54,8 @@ Jawab :
 Kami lebih ke pembuatan aplikasi, pengaturan library, dan pengelolaan datanya. Sedangkan PythonAnywhere menangani lingkungan server dan infrastruktur pendukungnya.
 
 3. Apa yang terjadi jika aplikasi kalian butuh **library sistem operasi khusus** yang tidak didukung platform PaaS (mis. driver khusus) — jelaskan kapan justru IaaS/kontainer custom (Tugas 11) lebih tepat dibanding PaaS.
+- Aplikasinya kemungkinan tidak berjalan baik karena tidak punya kebebasan untuk memasang atau mengubah sistem operasi server. Saat seperti ini, IaaS/kontainer custom lebih tepat untuk digunakan karena bisa menyiapkan sendiri sistem operasi dan lain-lain yang dibutuhkan aplikasi. Jadi, PaaS cocoknya untuk aplikasi aplikasi yang dapat dijalankan dengan fasilitas yang disediakan platform, sedangkan IaaS lebih cocok untuk aplikasi yang membutuhkan pengaturan sistem khusus .
+
 ## Struktur Submission
 
 ```
